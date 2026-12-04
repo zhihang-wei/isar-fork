@@ -8,7 +8,7 @@ ISAR_DIR=$(readlink -f $(dirname $0)/..)
 
 TEST_CONTAINER_VERSION=$(cat ${ISAR_DIR}/testsuite/dockerdata/version)
 
-export KAS_CONTAINER_IMAGE="${CONTAINER_BASENAME:-ghcr.io/ilbers/isar}/test-container:$TEST_CONTAINER_VERSION"
+export KAS_CONTAINER_IMAGE="${CONTAINER_BASENAME:-ghcr.io/zhihang-wei/isar-fork}/test-container:$TEST_CONTAINER_VERSION"
 
 ISAR_FLAG="--isar"
 case "$*" in
